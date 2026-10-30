@@ -1,5 +1,10 @@
 
+### Algorithms 
+
 [bfs.html](https://github.com/user-attachments/files/34179582/bfs.html)
+
+
+### Problems 
 
 [maze.html](https://github.com/user-attachments/files/34179591/maze.html)
 
