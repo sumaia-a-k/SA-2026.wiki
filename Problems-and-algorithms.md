@@ -11,3 +11,6 @@
 [maze.html](https://github.com/user-attachments/files/34179591/maze.html)
 
 [wordladder.html](https://github.com/user-attachments/files/34179593/wordladder.html)
+
+[npuzzle.html](https://github.com/user-attachments/files/34459500/npuzzle.html)
+
