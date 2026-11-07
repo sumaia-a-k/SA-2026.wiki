@@ -10,11 +10,13 @@
 [dfs.html](https://github.com/user-attachments/files/34231979/dfs.html)
 
 
+
 ### Problems 
 
 [maze.html](https://github.com/user-attachments/files/34179591/maze.html)
 
 [wordladder.html](https://github.com/user-attachments/files/34179593/wordladder.html)
 
-[npuzzle.html](https://github.com/user-attachments/files/34459500/npuzzle.html)
+[npuzzle.html](https://github.com/user-attachments/files/34526611/npuzzle.html)
+
 
