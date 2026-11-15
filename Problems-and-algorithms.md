@@ -9,6 +9,7 @@
 
 [dfs.html](https://github.com/user-attachments/files/34231979/dfs.html)
 
+[ucs.html](https://github.com/user-attachments/files/34872449/ucs.html)
 
 
 ### Problems 
