@@ -11,6 +11,15 @@
 
 [ucs.html](https://github.com/user-attachments/files/34872449/ucs.html)
 
+[heuristics.html](https://github.com/user-attachments/files/35862147/heuristics.html)
+
+[greedy.html](https://github.com/user-attachments/files/35862149/greedy.html)
+
+[astar.html](https://github.com/user-attachments/files/35862160/astar.html)
+
+[beam.html](https://github.com/user-attachments/files/35862162/beam.html)
+
+[hillclimbing.html](https://github.com/user-attachments/files/35862166/hillclimbing.html)
 
 ### Problems 
 
