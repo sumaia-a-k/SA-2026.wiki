@@ -21,6 +21,10 @@
 
 [hillclimbing.html](https://github.com/user-attachments/files/35862166/hillclimbing.html)
 
+[minimax.html](https://github.com/user-attachments/files/36121319/minimax.html)
+
+[alphabeta.html](https://github.com/user-attachments/files/36121325/alphabeta.html)
+
 ### Problems 
 
 [maze.html](https://github.com/user-attachments/files/34179591/maze.html)
